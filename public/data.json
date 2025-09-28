@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "Md Samim Login Issue",
+        "description": "The user is completely unable to log in to the dashboard facing persistent login errors.",
+        "customer": "John Doe",
+        "priority": "High",
+        "status": "New",
+        "createdAt": "2025-09-24"
+    },
+    {
+        "id": 2,
+        "title": "Payment not processing",
+        "description": "The payment process is stuck at the transaction from being completed successfully and causing delays for the customer.",
+        "customer": "Jane Smith",
+        "priority": "Medium",
+        "status": "New",
+        "createdAt": "2025-09-24"
+    },
+    {
+        "id": 3,
+        "title": "Profile Update Error",
+        "description": "Users are unable to update their profile information, including personal details and account settings, due to system errors.",
+        "customer": "Hassan",
+        "priority": "Low",
+        "status": "New",
+        "createdAt": "2025-09-23"
+    },
+    {
+        "id": 4,
+        "title": "Mobile App Crash",
+        "description": "The mobile application crashes frequently making it impossible for users to access app features without interruptions.",
+        "customer": "Sophia",
+        "priority": "High",
+        "status": "New",
+        "createdAt": "2025-09-23"
+    },
+    {
+        "id": 5,
+        "title": "Delayed Email Notifications",
+        "description": "Customers are not receiving email notifications promptly, resulting in delays in communication and important updates being missed.",
+        "customer": "Michael",
+        "priority": "Medium",
+        "status": "New",
+        "createdAt": "2025-09-22"
+    },
+    {
+        "id": 6,
+        "title": "Billing Mismatch",
+        "description": "There is a mismatch in the invoice amounts, causing confusion and potential which needs urgent correction.",
+        "customer": "Emma Wilson",
+        "priority": "High",
+        "status": "New",
+        "createdAt": "2025-09-22"
+    },
+    {
+        "id": 7,
+        "title": "Website Slow Loading",
+        "description": "The website homepage takes an unusually long time to load, around 10 seconds, negatively impacting user experience and engagement.",
+        "customer": "David Lee",
+        "priority": "Medium",
+        "status": "New",
+        "createdAt": "2025-09-21"
+    },
+    {
+        "id": 8,
+        "title": "Unable to Upload Files",
+        "description": "Users are facing difficulties uploading files, preventing important documents from being submitted.",
+        "customer": "Fatima Noor",
+        "priority": "Low",
+        "status": "New",
+        "createdAt": "2025-09-21"
+    },
+    {
+        "id": 9,
+        "title": "Refund Not Processed",
+        "description": "Customers have not received their refunds within the expected 7-day timeframe, causing dissatisfaction and potential complaints.",
+        "customer": "Kevin Martin",
+        "priority": "High",
+        "status": "New",
+        "createdAt": "2025-09-20"
+    },
+    {
+        "id": 10,
+        "title": "Security Concern",
+        "description": "Suspicious login activity has been detected from Europe, requiring immediate investigation.",
+        "customer": "Md Samim",
+        "priority": "High",
+        "status": "New",
+        "createdAt": "2025-09-20"
+    },
+    {
+        "id": 11,
+        "title": "Subscription Cancellation Issue",
+        "description": "Customers are unable to cancel their subscription plans due to system errors, creating inconvenience and dissatisfaction.",
+        "customer": "Rafi Islam",
+        "priority": "Medium",
+        "status": "New",
+        "createdAt": "2025-09-19"
+    },
+    {
+        "id": 12,
+        "title": "Broken Link on Dashboard",
+        "description": "One of the important links on the dashboard page is broken the intended page and accessing necessary information.",
+        "customer": "Sara Khatun",
+        "priority": "Low",
+        "status": "New",
+        "createdAt": "2025-09-18"
+    }
+]
